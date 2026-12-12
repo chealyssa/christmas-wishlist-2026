@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alyssa's Christmas Wishlist 2026</title>
+<link rel="stylesheet" href="style.css">
+<main>
+    <header>✧ ALYSSA'S CHRISTMAS WISHLIST 2026 ✧</header>
+    <h1>My wishlist blindboxes</h1>
+    <p><i>From my little hobbies to your little surprises.</i></p>
+    <div class="shelf" id="shelf"></div>
+    <div id="count" aria-live="polite"></div>
+    <div class="bar">
+        <div id="fill"></div>
+    </div>
+    <p id="hint"></p><button class="plain" id="reset">Start over</button>
+</main>
+<dialog id="reveal"><small>✧ A LITTLE CHRISTMAS WISH ✧</small>
+    <p><img class="photo" id="photo" alt=""></p>
+    <div id="fallback" hidden style="font-size:64px"></div>
+    <h2 id="name"></h2><a class="action" id="link" target="_blank" rel="noopener noreferrer">View gift ♡</a><br><button
+        class="plain" id="close">Keep unboxing ♡</button>
+</dialog>
+<div class="music">
+    <div class="player" id="player" hidden><a href="https://open.spotify.com/playlist/2334byCzdPuPFdiCH5QSz1"
+            target="_blank" rel="noopener">Open playlist in Spotify</a>
+        <div id="embed"></div>
+    </div><button id="music" aria-label="Toggle Spotify player">♫</button>
+</div>
+<script src="script.js"></script>
+
+</html>

@@ -1,0 +1,327 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(ellipse at 50% 15%, #fff8ec, #f4dce3);
+    color: #805563;
+    font-family: Georgia, serif;
+    text-align: center
+}
+
+main {
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+    margin: auto;
+    padding: 45px 16px 35px
+}
+
+header {
+    letter-spacing: 2px;
+    font-size: clamp(10px, 2.5vw, 14px)
+}
+
+h1 {
+    font-family: Georgia, serif;
+    color: #805563;
+    font-weight: normal;
+    font-size: clamp(26px, 5vw, 42px);
+    margin: 20px 0 12px
+}
+
+p {
+    line-height: 1.5
+}
+
+.shelf {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px 14px;
+    max-width: 470px;
+    margin: 38px auto
+}
+
+button,
+a {
+    font: inherit;
+    color: inherit
+}
+
+button {
+    cursor: pointer
+}
+
+.box {
+    position: relative;
+    aspect-ratio: .78;
+    width: 100%;
+    max-width: 125px;
+    margin: auto;
+    border: 1px solid #c795a6;
+    border-radius: 15px;
+    background: #efbfd0;
+    box-shadow: 0 6px 0 #80556312;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    transition: transform .2s;
+    overflow: hidden
+}
+
+.box:nth-child(even) {
+    background: #f0e2bf
+}
+
+.box:before {
+    content: '';
+    position: absolute;
+    inset: 7px;
+    border: 2px solid #fff9ee;
+    border-radius: 10px;
+    pointer-events: none
+}
+
+.box:after {
+    content: '';
+    position: absolute;
+    inset: 11px;
+    border: 1px solid #c8a2a7;
+    border-radius: 7px;
+    pointer-events: none
+}
+
+.box:hover {
+    transform: translateY(-4px)
+}
+
+.box small {
+    font-size: clamp(6px, 1.7vw, 10px);
+    letter-spacing: 1px
+}
+
+.q {
+    font-size: clamp(35px, 9vw, 65px);
+    line-height: 1.25
+}
+
+.star {
+    position: absolute;
+    color: #fff9ee;
+    left: 15%;
+    top: 28%
+}
+
+.star2 {
+    left: auto;
+    right: 15%;
+    top: 65%
+}
+
+.box.found {
+    box-shadow: 0 3px 0 #80556312
+}
+
+.box img {
+    width: 70%;
+    height: 55%;
+    object-fit: contain;
+    border-radius: 6px
+}
+
+.box .foundname {
+    font-size: 10px;
+    max-width: 80%;
+    margin-top: 5px
+}
+
+.bar {
+    height: 7px;
+    background: #e2c1ca;
+    border-radius: 20px;
+    max-width: 300px;
+    margin: 15px auto;
+    overflow: hidden
+}
+
+.bar div {
+    height: 100%;
+    background: #b97c90;
+    width: 0;
+    transition: width .4s
+}
+
+.plain {
+    border: 0;
+    background: none;
+    text-decoration: underline;
+    padding: 10px
+}
+
+.snow svg {
+    display: block;
+    width: 1em;
+    height: 1em
+}
+
+.snow {
+    position: fixed;
+    top: -10px;
+    color: white;
+    font-style: normal;
+    line-height: 1;
+    pointer-events: none;
+    animation: fall linear infinite;
+    z-index: 0
+}
+
+@keyframes fall {
+    to {
+        transform: translate(25px, 105vh)
+    }
+}
+
+@keyframes shake {
+
+    0%,
+    100% {
+        transform: rotate(0)
+    }
+
+    25% {
+        transform: rotate(-8deg)
+    }
+
+    75% {
+        transform: rotate(8deg)
+    }
+}
+
+.shake {
+    animation: shake .18s 4
+}
+
+.opening {
+    animation: open .35s forwards
+}
+
+@keyframes open {
+    to {
+        transform: scale(1.12);
+        opacity: .35
+    }
+}
+
+dialog {
+    font-family: Georgia, serif;
+    border: 1px solid #e6c0c8;
+    border-radius: 22px;
+    background: #fff9ef;
+    color: #805563;
+    width: min(90vw, 370px);
+    padding: 26px;
+    box-shadow: 0 15px 50px #80556333
+}
+
+dialog::backdrop {
+    background: #80556355;
+    backdrop-filter: blur(4px)
+}
+
+dialog[open] {
+    animation: pop .35s ease-out
+}
+
+@keyframes pop {
+    from {
+        transform: scale(.75);
+        opacity: 0
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1
+    }
+}
+
+.photo {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    border-radius: 12px
+}
+
+.action {
+    display: inline-block;
+    border: 0;
+    background: #b97c90;
+    color: white;
+    border-radius: 25px;
+    padding: 12px 22px;
+    text-decoration: none;
+    margin: 5px
+}
+
+.music {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    z-index: 2
+}
+
+.music button {
+    border: 1px solid #d9b6c1;
+    background: #fff6ed;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px
+}
+
+.player {
+    position: absolute;
+    bottom: 52px;
+    right: 0;
+    width: min(320px, 90vw);
+    background: #fff9ef;
+    padding: 8px;
+    border-radius: 12px
+}
+
+.spark {
+    position: fixed;
+    pointer-events: none;
+    z-index: 4;
+    color: white;
+    animation: burst .65s forwards
+}
+
+@keyframes burst {
+    to {
+        transform: translate(var(--x), var(--y)) scale(.2);
+        opacity: 0
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+    .snow,
+    .shake,
+    .opening,
+    dialog[open],
+    .spark {
+        animation: none
+    }
+}
+
+/* Blend white illustration backgrounds into the original card colors. */
+.box img,
+.photo {
+    mix-blend-mode: multiply;
+}
+
+[hidden] {
+    display: none !important;
+}
