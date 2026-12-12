@@ -16,7 +16,7 @@ unboxing experience instead of a traditional list.
 Six mystery boxes, six little wishes, and a little bit of Christmas magic.
 Each gift comes with an illustration hand-drawn by me! ♡
 
-### [Alyssa's Christmas Wishlist](https://YOUR_USERNAME.github.io/christmas-wishlist-2026/)
+### [Alyssa's Christmas Wishlist](https://chealyssa.github.io/christmas-wishlist-2026/)
 
 Take your time, enjoy the snowfall, turn on some Christmas music,
 and see what little surprises await you.
